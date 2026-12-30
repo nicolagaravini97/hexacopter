@@ -26,11 +26,10 @@ A six-rotor drone with a frame I designed in **PTC Creo** and printed on my own 
 |---|---|
 | Frame | 3D printed, custom design |
 | Motors | 6 × brushless motors |
-| Drivers | | 6 Hovership SimonK 12A ESC|
-| Propellers | 6 |
+| Drivers | 6 Hovership SimonK 12A ESC |
 | Battery | ZIPPY Compact 2700 mAh, 3S (11.1 V), 25C LiPo |
 | Receiver | Turnigy, 6 channels |
-| Controller |
+| Controller | Turnigy |
 
 ## Printed parts
 
