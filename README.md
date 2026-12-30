@@ -12,6 +12,7 @@ A six-rotor drone with a frame I designed in **PTC Creo** and printed on my own 
 - Green and black arms, to tell the orientation at a glance
 - Raised battery tray above the flight electronics, with strap mounting
 - Landing feet with ping-pong balls to soften touchdowns
+- Antennas protected by drinking straws
 - Editable Creo source files and ready-to-slice STL files
 
 ## Gallery
@@ -27,10 +28,12 @@ A six-rotor drone with a frame I designed in **PTC Creo** and printed on my own 
 | Frame | 3D printed, custom design |
 | Motors | 6 × brushless motors |
 | Drivers | 6 Hovership SimonK 12A ESC |
+| Controller | Turnigy |
+| Receiver | Turnigy, 6 channels |
 | Battery | ZIPPY Compact 2700 mAh, 3S (11.1 V), 25C LiPo |
 | Lights | 6 LED strips |
-| Receiver | Turnigy, 6 channels |
-| Controller | Turnigy |
+| Landing feet | 6 ping-pong balls |
+| Antennas guides | 2 drinking straws |
 
 ## Printed parts
 
