@@ -3,7 +3,7 @@
 A six-rotor drone with a frame I designed in **PTC Creo** and printed on my own 3D printer.
 
 <p align="center">
-  <img src="media/IMG_20260821_210803930.jpg" alt="Front view of the assembled hexacopter" width="700">
+  <img src="media/in-action.jpg" alt="Assembled hexacopter in action" width="700">
 </p>
 
 ## Features
@@ -11,14 +11,14 @@ A six-rotor drone with a frame I designed in **PTC Creo** and printed on my own 
 - Custom 3D-printed frame with six arms around a central two-plate hub
 - Green and black arms, to tell the orientation at a glance
 - Raised battery tray above the flight electronics, with strap mounting
-- Landing feet with rounded white tips to soften touchdowns
+- Landing feet with ping-pong balls to soften touchdowns
 - Editable Creo source files and ready-to-slice STL files
 
 ## Gallery
 
 | Top view | Electronics stack | Landing foot |
 |:---:|:---:|:---:|
-| <img src="media/IMG_20260821_210751074.jpg" alt="Top view" width="260"> | <img src="media/IMG_20260821_210706010.jpg" alt="Electronics stack" width="260"> | <img src="media/IMG_20260821_210602615.jpg" alt="Landing foot detail" width="260"> |
+| <img src="media/top-view.jpg" alt="Top view" width="260"> | <img src="media/electronics-stack.jpg" alt="Electronics stack" width="260"> | <img src="media/landing-foot.jpg" alt="Landing foot detail" width="260"> |
 
 ## Hardware
 
